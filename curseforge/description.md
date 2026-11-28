@@ -64,7 +64,7 @@ _You can find the successor to this modpack [<span style="color:#3598db"><strong
 
 ***
 
-<p align="center"><a href="https://wabbanode.com/affiliate/apocalypse-begins-zombie-apocalypse" rel="nofollow"><img src="https://raw.githubusercontent.com/RinkyDinkyNooble/abza3-beta/main/images/wabbanode-banner.png" alt="Play Apocalypse Begins [BETA] with your friends on Wabbanode"></a></p>
+<p align="center"><a href="https://wabbanode.com/affiliate/apocalypse-begins-zombie-apocalypse" rel="nofollow"><img src="https://raw.githubusercontent.com/RinkyDinkyNooble/abza3-beta/main/images/wabbanode-banner.webp" alt="Play Apocalypse Begins [BETA] with your friends on Wabbanode"></a></p>
 
 ***
 
