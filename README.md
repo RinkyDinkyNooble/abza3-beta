@@ -9,6 +9,8 @@ The 3.x line of [Apocalypse Begins](https://www.curseforge.com/minecraft/modpack
 | `CLIENT/` | The CurseForge export: `manifest.json`, `modlist.html` and `overrides/` |
 | `SERVER/` | The server pack. Its `mods/` come from CurseForge and stay out of git |
 | `tools/` | `set_version.py`, `check_release.py` and `icon/make_icon.py` |
+| `curseforge/` | `description.md`, the CurseForge project description |
+| `images/` | Images the description links to, such as the Wabbanode banner |
 
 The first commit is the published 3.0.1, unchanged.
 
